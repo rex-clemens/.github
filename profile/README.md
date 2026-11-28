@@ -19,6 +19,7 @@
 | Konvergo | De l'idée à la fabrication : CAO, calcul, méthodes, programme ISO |
 | Rex Clemens Capital | Analyse financière et recherche quantitative |
 | Facturator | Facturation pour les entreprises africaines |
+| Apis | Robots et véhicules pilotés par Sydra : APIS Alpha, APIS-CARS |
 
 ### Socle
 
